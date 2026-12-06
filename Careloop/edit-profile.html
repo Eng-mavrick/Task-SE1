@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Profile | CareLoop</title>
+
+    <link rel="shortcut icon"
+          href="logo up.png">
+
+    <link rel="stylesheet"
+          href="edit-profile.css">
+
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--================ PALESTINE BANNER ================-->
+
+<div class="palestine-banner">
+
+    <span>🇵🇸 فلسطين حرة</span>
+
+    <span class="divider">|</span>
+
+    <span>Free Palestine 🇵🇸</span>
+
+</div>
+
+<!--================ HEADER ================-->
+
+<header class="edit-header">
+
+    <div class="logo">
+
+        <h2>
+
+            <span class="blue1">
+
+                Care
+
+            </span>
+
+            <span class="green1">
+
+                Loop
+
+            </span>
+
+        </h2>
+
+    </div>
+
+</header>
+
+<!--================ MAIN ================-->
+
+<main class="edit-profile-container">
+
+<!--================ PAGE HEADER ================-->
+
+<section class="page-header">
+
+    <h1>
+
+        Edit Profile
+
+    </h1>
+
+    <p>
+
+        Update your personal and medical information.
+
+    </p>
+
+</section>
+
+<!--================ PROFILE PHOTO ================-->
+
+<form id="editProfileForm">
+
+<section class="edit-card">
+
+    <div class="profile-image-section">
+
+        <img id="profilePreview"
+
+             src="images/default-avatar.png"
+
+             alt="Profile">
+
+        <input
+
+            type="file"
+
+            id="profileImageInput"
+
+            accept="image/*"
+
+            hidden>
+
+        <button
+
+            type="button"
+
+            id="changePhotoBtn"
+
+            class="change-photo-btn">
+
+            <i class="fa-solid fa-camera"></i>
+
+            Change Photo
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--================ PERSONAL INFORMATION ================-->
+
+<section class="edit-card">
+
+<h2>
+
+    Personal Information
+
+</h2>
+
+<div class="form-grid">
+
+<div class="input-box">
+
+<label>
+
+Full Name
+
+</label>
+
+<input
+
+type="text"
+
+id="fullName"
+
+placeholder="Enter your full name">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Email
+
+</label>
+
+<input
+
+type="email"
+
+id="email"
+
+placeholder="Enter your email">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+
+type="tel"
+
+id="phone"
+
+placeholder="Enter your phone number">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Date of Birth
+
+</label>
+
+<input
+
+type="date"
+
+id="birthDate">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Gender
+
+</label>
+
+<select id="gender">
+
+<option value="Male">
+
+Male
+
+</option>
+
+<option value="Female">
+
+Female
+
+</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Blood Group
+
+</label>
+
+<select id="bloodGroup">
+
+<option>A+</option>
+
+<option>A-</option>
+
+<option>B+</option>
+
+<option>B-</option>
+
+<option>AB+</option>
+
+<option>AB-</option>
+
+<option>O+</option>
+
+<option>O-</option>
+
+</select>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ MEDICAL INFORMATION ================-->
+
+<section class="edit-card">
+
+<h2>
+
+Medical Information
+
+</h2>
+
+<div class="form-grid">
+
+<div class="input-box">
+
+<label>
+
+Height (cm)
+
+</label>
+
+<input
+
+type="number"
+
+id="height"
+
+placeholder="Enter your height">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Weight (kg)
+
+</label>
+
+<input
+
+type="number"
+
+id="weight"
+
+placeholder="Enter your weight">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Chronic Diseases
+
+</label>
+
+<input
+
+type="text"
+
+id="diseases"
+
+placeholder="Example: Diabetes">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Allergies
+
+</label>
+
+<input
+
+type="text"
+
+id="allergies"
+
+placeholder="Example: Penicillin">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!--================ DOCTOR INFORMATION ================-->
+
+<section class="edit-card">
+
+<h2>
+
+Doctor Information
+
+</h2>
+
+<div class="form-grid">
+
+<div class="input-box">
+
+<label>
+
+Doctor Name
+
+</label>
+
+<input
+
+type="text"
+
+id="doctorName"
+
+placeholder="Doctor Name">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Hospital
+
+</label>
+
+<input
+
+type="text"
+
+id="hospital"
+
+placeholder="Hospital Name">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Doctor Phone
+
+</label>
+
+<input
+
+type="tel"
+
+id="doctorPhone"
+
+placeholder="+20xxxxxxxxxx">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Next Appointment
+
+</label>
+
+<input
+
+type="date"
+
+id="appointment">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!--================ EMERGENCY CONTACT ================-->
+
+<section class="edit-card">
+
+<h2>
+
+Emergency Contact
+
+</h2>
+
+<div class="form-grid">
+
+<div class="input-box">
+
+<label>
+
+Full Name
+
+</label>
+
+<input
+
+type="text"
+
+id="emergencyName"
+
+placeholder="Emergency Contact Name">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Relationship
+
+</label>
+
+<select id="relationship">
+
+<option>
+
+Father
+
+</option>
+
+<option>
+
+Mother
+
+</option>
+
+<option>
+
+Brother
+
+</option>
+
+<option>
+
+Sister
+
+</option>
+
+<option>
+
+Son
+
+</option>
+
+<option>
+
+Daughter
+
+</option>
+
+<option>
+
+Friend
+
+</option>
+
+<option>
+
+Other
+
+</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+
+type="tel"
+
+id="emergencyPhone"
+
+placeholder="+20xxxxxxxxxx">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!--================ MEDICAL NOTES ================-->
+
+<section class="edit-card">
+
+    <h2>
+
+        Medical Notes
+
+    </h2>
+
+    <textarea
+
+        id="medicalNotes"
+
+        rows="6"
+
+        placeholder="Write your medical notes here...">
+
+    </textarea>
+
+</section>
+
+
+<!--================ FORM BUTTONS ================-->
+
+<div class="form-buttons">
+
+    <button
+
+        type="submit"
+
+        class="save-btn">
+
+        <i class="fa-solid fa-floppy-disk"></i>
+
+        Save Changes
+
+    </button>
+
+    <a
+
+        href="profile.html"
+
+        class="cancel-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Cancel
+
+    </a>
+
+</div>
+
+</form>
+
+</main>
+
+
+<!--================ FOOTER ================-->
+
+<footer class="dashboard-footer">
+
+    <p>
+
+        © 2026 CareLoop
+
+    </p>
+
+    <span>
+
+        Stay Healthy ❤️
+
+    </span>
+
+</footer>
+
+
+<script src="profile.js"></script>
+
+<script src="edit-profile.js"></script>
+
+</body>
+
+</html>
+

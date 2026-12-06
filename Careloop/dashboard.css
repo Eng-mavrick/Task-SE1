@@ -1,0 +1,2837 @@
+/* ===============================
+        Google Font
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===============================
+        Reset
+================================== */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#F5F7FB;
+
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ===============================
+        Dashboard Layout
+================================== */
+
+.dashboard{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/*================ Palestine Banner ================*/
+
+.palestine-banner{
+
+width:100%;
+
+background:#034be7;
+
+color:#fff;
+
+padding:10px 20px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:15px;
+
+font-size:15px;
+
+font-weight:600;
+
+letter-spacing:.5px;
+
+margin-bottom: 20PX;
+
+}
+
+.palestine-banner .divider{
+
+color:#18B69B;
+
+font-weight:bold;
+
+}
+
+
+
+/* ===============================
+        Sidebar
+================================== */
+
+
+
+.sidebar.active{
+
+    transform:translateX(-100%);
+
+}
+
+.profile-dropdown{
+
+    display:none;
+
+}
+
+.profile-dropdown.show{
+
+    display:block;
+
+}
+
+/* Notification */
+
+.notification-menu{
+
+    display:none;
+
+}
+
+.notification-menu.show{
+
+    display:block;
+
+}
+
+.sidebar{
+
+    width:260px;
+
+    background:#081B45;
+
+    color:white;
+
+    padding:30px 20px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    z-index: 1000;
+
+    height:100vh;
+
+    overflow-y:auto;
+
+    transition:.4s ease;
+
+}
+
+/*=========================================
+        Hide Sidebar
+=========================================*/
+
+.sidebar.hide{
+
+    transform:translateX(-100%);
+
+}
+
+.main.full{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+.logo h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.logo .blue{
+
+    color:#2F6BFF;
+
+}
+
+.logo .green{
+
+    color:#27C4A8;
+
+}
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#D8E1F1;
+
+    padding:15px 18px;
+
+    border-radius:15px;
+
+    transition:.35s;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.menu li a i{
+
+    width:24px;
+
+    font-size:18px;
+
+    text-align:center;
+
+}
+
+.menu li.active a{
+
+    background:#2F6BFF;
+
+    color:white;
+
+}
+
+.menu li a:hover{
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+}
+
+/* ===============================
+        Main
+================================== */
+
+.main{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:35px;
+
+    position:relative;
+
+    z-index:1;
+
+    transition:.4s ease;
+
+}
+
+/*================ Date Time ================*/
+
+.date-time{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:flex-end;
+
+margin-right:25px;
+
+}
+
+.date-time span:first-child{
+
+font-size:14px;
+
+font-weight:600;
+
+color:#555;
+
+}
+
+.date-time span:last-child{
+
+font-size:22px;
+
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+
+/* ===============================
+        Topbar
+================================== */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.topbar h1{
+
+    color:#0F1D4D;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.topbar h1 span{
+
+    color:#2F6BFF;
+
+}
+
+.topbar p{
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+.top-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.top-icons button{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    background:white;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.top-icons button i{
+
+    font-size:20px;
+
+    color:#0F1D4D;
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:white;
+
+    padding:10px 18px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.profile img{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile span{
+
+    color:#0F1D4D;
+
+    font-weight:600;
+
+}
+
+/*==========================================
+            PROFILE
+==========================================*/
+
+.profile{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+cursor:pointer;
+
+position:relative;
+
+}
+
+.profile-arrow{
+
+font-size:14px;
+
+color:#777;
+
+transition:.3s;
+
+}
+
+/*==========================================
+        PROFILE DROPDOWN
+==========================================*/
+
+.profile-dropdown{
+
+position:absolute;
+
+top:85px;
+
+right:30px;
+
+width:240px;
+
+background:#fff;
+
+border-radius:16px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+padding:12px 0;
+
+display:none;
+
+z-index:9999;
+
+animation:dropdown .25s ease;
+
+}
+
+.profile-dropdown.active{
+
+display:block;
+
+}
+
+.profile-dropdown a{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:14px 22px;
+
+text-decoration:none;
+
+color:#444;
+
+font-size:15px;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+.profile-dropdown a:hover{
+
+background:#F4F8FF;
+
+color:#2F6BFF;
+
+}
+
+.profile-dropdown i{
+
+width:20px;
+
+text-align:center;
+
+}
+
+.profile-dropdown hr{
+
+border:none;
+
+height:1px;
+
+background:#E8E8E8;
+
+margin:8px 0;
+
+}
+
+.logout-link{
+
+color:#E53935 !important;
+
+}
+
+.logout-link:hover{
+
+background:#FFF2F2 !important;
+
+}
+
+@keyframes dropdown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-10px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.profile-arrow{
+
+transition:.3s;
+
+}
+
+.profile-arrow.rotate{
+
+transform:rotate(180deg);
+
+}
+
+/* ==========================================
+            Statistics Cards
+========================================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:22px;
+
+    margin-bottom:30px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.stat-card h2{
+
+    font-size:42px;
+
+    color:#163B70;
+
+    margin-bottom:5px;
+
+}
+
+.stat-card p{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+.stat-card i{
+
+    font-size:28px;
+
+    color:#18B69B;
+
+}
+
+.stat-card:nth-child(2) i{
+
+    color:#F59E0B;
+
+}
+
+.stat-card:nth-child(3) i{
+
+    color:#18B69B;
+
+}
+
+.stat-card:nth-child(4) i{
+
+    color:#2F6BFF;
+
+}
+
+/* ==========================================
+            Main Grid
+========================================== */
+
+.content-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+}
+
+.content-grid section{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+}
+
+.content-grid h2{
+
+    color:#163B70;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+/* ======================================
+        Today's Medicines
+====================================== */
+
+.section-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:25px;
+
+}
+
+.section-header a{
+
+color:#2F6BFF;
+
+font-weight:600;
+
+}
+
+.medicine-list{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.medicine-item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px;
+
+border-radius:15px;
+
+background:#F8FAFD;
+
+transition:.3s;
+
+}
+
+.medicine-item:hover{
+
+transform:translateX(6px);
+
+}
+
+.medicine-info{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.medicine-icon{
+
+width:55px;
+
+height:55px;
+
+border-radius:15px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:20px;
+
+}
+
+.blue-bg{
+
+background:#2F6BFF;
+
+}
+
+.green-bg{
+
+background:#18B69B;
+
+}
+
+.orange-bg{
+
+background:#F59E0B;
+
+}
+
+.medicine-info h3{
+
+color:#163B70;
+
+font-size:17px;
+
+margin-bottom:4px;
+
+}
+
+.medicine-info span{
+
+color:#888;
+
+font-size:14px;
+
+}
+
+.taken{
+
+background:#DDF8EC;
+
+color:#18B69B;
+
+padding:8px 18px;
+
+border-radius:25px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+.pending{
+
+background:#FFF4D8;
+
+color:#F59E0B;
+
+padding:8px 18px;
+
+border-radius:25px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+.medicine-status{
+
+    padding:8px 18px;
+
+    border-radius:25px;
+
+    background:#EEF3FF;
+
+    color:#2F6BFF;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+            Next Reminder
+========================================== */
+
+.next-reminder{
+
+    min-height:280px;
+
+}
+
+.reminder-box{
+
+    margin-top:20px;
+
+    background:#2F6BFF;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    color:white;
+
+}
+
+.reminder-box h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+.reminder-box p{
+
+    opacity:.9;
+
+    margin-bottom:15px;
+
+}
+
+.reminder-time{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,.15);
+
+    padding:10px 18px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+.countdown{
+
+    margin-top:20px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.25);
+
+}
+
+.countdown span{
+
+    display:block;
+
+    font-size:14px;
+
+    opacity:.8;
+
+}
+
+.countdown h2{
+
+    margin-top:8px;
+
+    font-size:30px;
+
+}
+
+/*================ Prayer Card ================*/
+
+.prayer-card{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.prayer-card .section-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.prayer-card h2{
+
+font-size:24px;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+color:#2F6BFF;
+
+}
+
+.prayer-card h2 i{
+
+color:#18B69B;
+
+}
+
+.prayer-card .section-header a{
+
+color:#2F6BFF;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.prayer-card .section-header a:hover{
+
+color:#18B69B;
+
+}
+
+.next-prayer{
+
+background:linear-gradient(135deg,#2F6BFF,#18B69B);
+
+border-radius:18px;
+
+padding:25px;
+
+text-align:center;
+
+color:#fff;
+
+}
+
+.next-prayer h3{
+
+font-size:16px;
+
+font-weight:500;
+
+margin-bottom:10px;
+
+}
+
+.next-prayer h1{
+
+font-size:38px;
+
+margin-bottom:8px;
+
+}
+
+.next-prayer span{
+
+font-size:20px;
+
+font-weight:600;
+
+}
+
+.prayer-list{
+
+display:flex;
+
+flex-direction:column;
+
+gap:12px;
+
+}
+
+.prayer-item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 18px;
+
+background:#F8FAFC;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.prayer-item:hover{
+
+transform:translateX(8px);
+
+background:#EEF4FF;
+
+}
+
+.prayer-item span{
+
+font-size:16px;
+
+font-weight:500;
+
+}
+
+.prayer-item strong{
+
+color:#2F6BFF;
+
+font-size:16px;
+
+}
+
+/* ==========================================
+            Quick Actions
+========================================== */
+
+.quick-actions{
+
+    min-height:250px;
+
+}
+
+.action-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.action-card{
+
+    background:#F8FAFD;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    border:2px solid transparent;
+
+}
+
+.action-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#2F6BFF;
+
+    background:#EEF4FF;
+
+}
+
+.action-card i{
+
+    font-size:34px;
+
+    color:#2F6BFF;
+
+    margin-bottom:15px;
+
+}
+
+.action-card h3{
+
+    color:#163B70;
+
+    font-size:17px;
+
+}
+
+/* ==========================================
+            Weekly Progress
+========================================== */
+
+.progress{
+
+    min-height:260px;
+
+}
+
+.progress-box{
+
+    margin-top:20px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#E7ECF7;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin:25px 0;
+
+}
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#2F6BFF,#18B69B);
+
+    border-radius:30px;
+
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+            Health Tip
+========================================== */
+
+.health-tip{
+
+    min-height:220px;
+
+}
+
+.tip-card{
+
+    margin-top:20px;
+
+    background:linear-gradient(135deg,#2F6BFF,#18B69B);
+
+    color:white;
+
+    border-radius:18px;
+
+    padding:28px;
+
+}
+
+.tip-card i{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.tip-card h3{
+
+    margin-bottom:12px;
+
+}
+
+.tip-card p{
+
+    line-height:1.7;
+
+    opacity:.95;
+
+}
+
+/*=========================================
+            Content Grid Layout
+=========================================*/
+
+.content-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+.content-grid section{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.07);
+
+}
+
+.content-grid h2{
+
+    font-size:22px;
+
+    color:#163B70;
+
+    margin-bottom:20px;
+
+}
+
+/*=========================================
+            Second Row
+=========================================*/
+
+.quick-actions{
+
+    margin-top:25px;
+
+}
+
+.prayer-card{
+
+    margin-top:25px;
+
+}
+
+.progress{
+
+    margin-top:25px;
+
+}
+
+.health-tip{
+
+    margin-top:25px;
+
+}
+
+/*=========================================
+            Section Header
+=========================================*/
+
+.section-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.section-header h2{
+
+    margin:0;
+
+}
+
+.section-header a{
+
+    color:#2F6BFF;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.section-header a:hover{
+
+    color:#18B69B;
+
+}
+
+/*=========================================
+            Card Hover
+=========================================*/
+
+.content-grid section{
+
+    transition:.35s;
+
+}
+
+.content-grid section:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+            Scroll Style
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2F6BFF;
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EDF2F8;
+
+}
+
+/*====================================
+        Circular Progress
+====================================*/
+
+.progress{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.progress-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.circle{
+
+    width:170px;
+
+    height:170px;
+
+    position:relative;
+
+}
+
+.circle svg{
+
+    width:170px;
+
+    height:170px;
+
+    transform:rotate(-90deg);
+
+}
+
+.circle svg circle{
+
+    fill:none;
+
+    stroke-width:12;
+
+}
+
+.bg{
+
+    stroke:#E8EDF5;
+
+}
+
+.progress-circle{
+
+    stroke:#2F6BFF;
+
+    stroke-linecap:round;
+
+    stroke-dasharray:408;
+
+    stroke-dashoffset:408;
+
+    transition:1s;
+
+}
+
+.progress-number{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+}
+
+.progress-number h2{
+
+    font-size:34px;
+
+    color:#163B70;
+
+}
+
+.progress p{
+
+    margin-top:25px;
+
+    color:#666;
+
+    text-align:center;
+
+    max-width:250px;
+
+    line-height:1.6;
+
+}
+
+/*=========================================
+        Buttons
+=========================================*/
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+}
+
+/*=========================================
+        Images
+=========================================*/
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/*=========================================
+        Links
+=========================================*/
+
+a{
+
+    text-decoration:none;
+
+}
+
+/*=========================================
+        Card Animation
+=========================================*/
+
+.stat-card,
+.content-grid section,
+.action-card{
+
+    transition:.35s ease;
+
+}
+
+.stat-card:hover,
+.content-grid section:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+/*=========================================
+        Responsive
+=========================================*/
+
+@media(max-width:1200px){
+
+.stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.content-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.sidebar{
+
+width:90px;
+
+padding:25px 10px;
+
+}
+
+.logo h2{
+
+display:none;
+
+}
+
+.menu li a{
+
+justify-content:center;
+
+padding:16px;
+
+}
+
+.menu li a span{
+
+display:none;
+
+}
+
+.main{
+
+margin-left:90px;
+
+width:calc(100% - 90px);
+
+padding:25px;
+
+}
+
+.topbar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+.action-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.main{
+
+padding:20px;
+
+}
+
+.topbar h1{
+
+font-size:28px;
+
+}
+
+.section-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:12px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.sidebar{
+
+display:none;
+
+}
+
+.main{
+
+margin-left:0;
+
+width:100%;
+
+padding:18px;
+
+}
+
+.profile span{
+
+display:none;
+
+}
+
+.top-icons{
+
+gap:12px;
+
+}
+
+.topbar h1{
+
+font-size:24px;
+
+}
+
+}
+
+/*=========================================
+            Next Reminder Card
+=========================================*/
+
+.next-reminder{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.reminder-card{
+
+    margin-top:15px;
+
+    background:linear-gradient(135deg,#2F6BFF,#4F8DFF);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    color:#fff;
+
+}
+
+.reminder-card h3{
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.reminder-card .medicine-name{
+
+    font-size:20px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+.reminder-card .reminder-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:15px;
+
+}
+
+.reminder-card .label{
+
+    font-size:14px;
+
+    opacity:.85;
+
+}
+
+.reminder-card .value{
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.reminder-card .countdown{
+
+    margin-top:20px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.2);
+
+}
+
+.reminder-card .countdown h2{
+
+    font-size:28px;
+
+    margin-top:8px;
+
+}
+
+.reminder-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    color:#2F6BFF;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.reminder-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/*=========================================
+            Prayer Times
+=========================================*/
+
+.prayer-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.prayer-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-top:10px;
+
+}
+
+.prayer-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    background:#F8FAFD;
+
+    transition:.3s;
+
+}
+
+.prayer-item:hover{
+
+    background:#EEF4FF;
+
+}
+
+.prayer-item.active{
+
+    background:#2F6BFF;
+
+    color:#fff;
+
+}
+
+.prayer-item.active span{
+
+    color:#fff;
+
+}
+
+.prayer-name{
+
+    font-weight:600;
+
+    color:#163B70;
+
+}
+
+.prayer-time{
+
+    font-weight:600;
+
+    color:#18B69B;
+
+}
+
+.prayer-item.active .prayer-time{
+
+    color:#fff;
+
+}
+
+.next-prayer{
+
+    margin-top:20px;
+
+    background:#081B45;
+
+    color:#fff;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+.next-prayer h3{
+
+    font-size:18px;
+
+    margin-bottom:10px;
+
+}
+
+.next-prayer h2{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+.next-prayer p{
+
+    opacity:.85;
+
+}
+
+/*=========================================
+        Notification
+=========================================*/
+
+.notification{
+
+    position:relative;
+
+}
+
+.notification-btn{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    cursor:pointer;
+
+    position:relative;
+
+}
+
+.notification-btn i{
+
+    font-size:20px;
+
+    color:#163B70;
+
+}
+
+.notification-count{
+
+    position:absolute;
+
+    top:-6px;
+
+    right:-6px;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#E53935;
+
+    color:#fff;
+
+    font-size:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:600;
+
+}
+.notification-menu.active{
+    display:block;
+}
+
+.notification-menu{
+
+    position:absolute;
+
+    top:65px;
+
+    right:0;
+
+    width:340px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    overflow:hidden;
+
+    display:none;
+
+    z-index:100;
+
+}
+
+.notification-header{
+
+    padding:18px 22px;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+.notification-header h3{
+
+    color:#163B70;
+
+}
+
+.notification-list{
+
+    max-height:350px;
+
+    overflow-y:auto;
+
+}
+
+.notification-item{
+
+    display:flex;
+
+    gap:15px;
+
+    padding:18px 22px;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+.notification-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.notification-item i{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:#EEF4FF;
+
+    color:#2F6BFF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.notification-item h4{
+
+    color:#163B70;
+
+    margin-bottom:6px;
+
+    font-size:15px;
+
+}
+
+.notification-item p{
+
+    color:#777;
+
+    font-size:13px;
+
+    line-height:1.5;
+
+}
+
+/*=========================================
+            Profile
+=========================================*/
+
+.profile{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    cursor:pointer;
+
+}
+
+.profile img{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #2F6BFF;
+
+}
+
+.profile-info h4{
+
+    color:#163B70;
+
+    font-size:16px;
+
+}
+
+.profile-info span{
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+.profile .fa-chevron-down{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+/*=========================================
+        Profile Menu
+=========================================*/
+
+.profile-menu{
+
+    position:absolute;
+
+    top:70px;
+
+    right:0;
+
+    width:240px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    display:none;
+
+    z-index:100;
+
+}
+
+.profile-menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:16px 20px;
+
+    color:#163B70;
+
+    transition:.3s;
+
+}
+
+.profile-menu a:hover{
+
+    background:#EEF4FF;
+
+}
+
+.profile-menu i{
+
+    width:20px;
+
+    color:#2F6BFF;
+
+}
+
+.profile-menu hr{
+
+    border:none;
+
+    border-top:1px solid #EEF2F7;
+
+}
+
+.logout{
+
+    color:#E53935 !important;
+
+}
+
+.logout i{
+
+    color:#E53935;
+
+}
+
+/*=========================================
+            Today's Summary
+=========================================*/
+
+.today-summary{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px ;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+    margin-bottom: 25px;
+
+    
+
+}
+
+.summary-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.summary-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:14px 18px;
+
+    background:#F8FAFD;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+
+
+.summary-item i{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#2F6BFF;
+
+    color:#fff;
+
+    font-size:20px;
+
+}
+
+.summary-item h4{
+
+    color:#163B70;
+
+    margin-bottom:5px;
+
+}
+
+.summary-item span{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+.menu-toggle{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-right:18px;
+
+}
+
+.menu-toggle i{
+
+    font-size:20px;
+
+    color:#163B70;
+
+}
+
+/*=========================================
+        Recent Activity
+=========================================*/
+
+.recent-activity{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+    margin-bottom: 25px;
+
+}
+
+.activity-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.activity-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    background:#F8FAFD;
+
+    transition:.3s;
+
+}
+
+.activity-item:hover{
+
+    background:#EEF4FF;
+
+}
+
+.activity-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:20px;
+
+}
+
+.activity-icon.medicine{
+
+    background:#2F6BFF;
+
+}
+
+.activity-icon.prayer{
+
+    background:#18B69B;
+
+}
+
+.activity-icon.notification{
+
+    background:#F59E0B;
+
+}
+
+.activity-info h4{
+
+    color:#163B70;
+
+    margin-bottom:6px;
+
+}
+
+.activity-info p{
+
+    color:#777;
+
+    line-height:1.5;
+
+    font-size:14px;
+
+}
+
+/*=========================================
+            Upcoming Events
+=========================================*/
+
+.upcoming-events{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.07);
+
+}
+
+.event-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.event-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:16px;
+
+    background:#F8FAFD;
+
+    border-radius:16px;
+
+    transition:.3s;
+
+}
+
+.event-item:hover{
+
+    background:#EEF4FF;
+
+}
+
+.event-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:20px;
+
+}
+
+.event-icon.medicine{
+
+    background:#2F6BFF;
+
+}
+
+.event-icon.prayer{
+
+    background:#18B69B;
+
+}
+
+.event-icon.doctor{
+
+    background:#F59E0B;
+
+}
+
+.event-content h4{
+
+    color:#163B70;
+
+    margin-bottom:6px;
+
+}
+
+.event-content p{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+/*=========================================
+            Bottom Grid
+=========================================*/
+
+.bottom-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+    margin-top:30px;
+
+    align-items:start;
+
+}
+
+.progress-container{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+padding:20px;
+
+}
+
+.circle{
+
+position:relative;
+
+width:170px;
+
+height:170px;
+
+margin-bottom:20px;
+
+}
+
+.circle svg{
+
+transform:rotate(-90deg);
+
+}
+
+.progress-number{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+text-align:center;
+
+}
+
+.progress-number h2{
+
+font-size:32px;
+
+color:var(--primary);
+
+}
+
+/*=========================================
+          Footer
+=========================================*/
+
+.dashboard-footer{
+
+    margin-top:50px;
+
+    margin-left:260px;
+
+    padding:25px 40px;
+
+    border-top:1px solid #E8EDF5;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#173B69;
+
+    color:white;
+
+}
+
+.dashboard-footer span{
+
+    color:#2F6BFF;
+
+    font-weight:600;
+
+}
+
+@media(max-width:768px){
+
+.dashboard-footer{
+
+flex-direction:column;
+
+gap:10px;
+
+text-align:center;
+
+}
+
+}
+
+
+
+.dashboard{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+.sidebar{
+
+    width:280px;
+
+    transition:.35s ease;
+
+    overflow:hidden;
+
+}
+
+.main{
+
+    flex:1;
+
+    transition:.35s ease;
+
+    padding:30px;
+
+}
+
+/* عند إخفاء السايدبار */
+
+.dashboard.sidebar-hidden .sidebar{
+
+    width:0;
+
+    min-width:0;
+
+    padding:0;
+
+    border:none;
+
+    overflow:hidden;
+
+}
+
+.dashboard.sidebar-hidden .main{
+
+    width:100%;
+
+    margin-left:0;
+
+    flex:1;
+
+}
+
+/* زرار الهامبرجر */
+
+.menu-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    color:#2563eb;
+
+}

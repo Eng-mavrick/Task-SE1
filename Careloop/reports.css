@@ -1,0 +1,730 @@
+/* ===============================
+        Google Font
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===============================
+        Reset
+================================== */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#F5F7FB;
+
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ===============================
+        Dashboard Layout
+================================== */
+
+.dashboard{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/*================ Palestine Banner ================*/
+
+.palestine-banner{
+
+width:100%;
+
+background:#034be7;
+
+color:#fff;
+
+padding:10px 20px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:15px;
+
+font-size:15px;
+
+font-weight:600;
+
+letter-spacing:.5px;
+
+margin-bottom: 20PX;
+
+}
+
+.palestine-banner .divider{
+
+color:#18B69B;
+
+font-weight:bold;
+
+}
+
+
+
+/* ===============================
+        Sidebar
+================================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:#081B45;
+
+    color:white;
+
+    padding:30px 20px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    z-index: 1000;
+
+    height:100vh;
+
+    overflow-y:auto;
+
+    transition:.4s ease;
+
+}
+
+/*=========================================
+        Hide Sidebar
+=========================================*/
+
+.sidebar.hide{
+
+    transform:translateX(-100%);
+
+}
+
+.main.full{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+.logo h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.logo .blue{
+
+    color:#2F6BFF;
+
+}
+
+.logo .green{
+
+    color:#27C4A8;
+
+}
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#D8E1F1;
+
+    padding:15px 18px;
+
+    border-radius:15px;
+
+    transition:.35s;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.menu li a i{
+
+    width:24px;
+
+    font-size:18px;
+
+    text-align:center;
+
+}
+
+.menu li.active a{
+
+    background:#2F6BFF;
+
+    color:white;
+
+}
+
+.menu li a:hover{
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+}
+
+/* ===============================
+        Main
+================================== */
+
+.main{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:35px;
+
+    position:relative;
+
+    z-index:1;
+
+    transition:.4s ease;
+
+}
+
+/*======================================================
+                    REPORTS PAGE
+======================================================*/
+
+.page-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin:35px 0;
+
+flex-wrap:wrap;
+
+gap:20px;
+
+}
+
+.page-header h1{
+
+font-size:40px;
+
+font-weight:700;
+
+color:#222;
+
+margin-bottom:8px;
+
+}
+
+.page-header p{
+
+font-size:16px;
+
+color:#777;
+
+}
+
+/*======================================================
+                DOWNLOAD BUTTON
+======================================================*/
+
+.download-report{
+
+background:#2F6BFF;
+
+color:#fff;
+
+padding:14px 28px;
+
+border:none;
+
+border-radius:14px;
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+transition:.3s;
+
+box-shadow:0 12px 25px rgba(47,107,255,.25);
+
+}
+
+.download-report:hover{
+
+background:#18B69B;
+
+transform:translateY(-4px);
+
+}
+
+/*======================================================
+                REPORT CARDS
+======================================================*/
+
+.report-stats{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.report-card{
+
+background:#fff;
+
+border-radius:20px;
+
+padding:25px;
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.report-card:hover{
+
+transform:translateY(-6px);
+
+}
+
+.report-card h2{
+
+font-size:30px;
+
+margin-bottom:5px;
+
+color:#222;
+
+}
+
+.report-card p{
+
+font-size:15px;
+
+color:#777;
+
+}
+
+.report-icon{
+
+width:70px;
+
+height:70px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:18px;
+
+font-size:26px;
+
+color:#fff;
+
+}
+
+.blue{
+
+background:#2F6BFF;
+
+}
+
+.green{
+
+background:#18B69B;
+
+}
+
+.blue1 {
+    color: #2F6BFF;
+}
+
+.green1 {
+    color: #18B69B;
+}
+
+.orange{
+
+background:#F4B400;
+
+}
+
+.red{
+
+background:#E53935;
+
+}
+
+/*======================================================
+                    CHARTS
+======================================================*/
+
+.charts-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.chart-card{
+
+background:#fff;
+
+border-radius:20px;
+
+padding:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.chart-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.card-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.card-header h2{
+
+font-size:22px;
+
+color:#222;
+
+}
+
+.chart-card canvas{
+
+width:100% !important;
+
+height:330px !important;
+
+}
+
+/*======================================================
+                RECENT ACTIVITY
+======================================================*/
+
+.recent-report{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+margin-bottom:35px;
+
+}
+
+.activity-table{
+
+overflow-x:auto;
+
+}
+
+.activity-table table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+.activity-table th{
+
+background:#F7F9FC;
+
+padding:16px;
+
+text-align:left;
+
+font-size:15px;
+
+font-weight:600;
+
+color:#333;
+
+}
+
+.activity-table td{
+
+padding:18px 16px;
+
+border-bottom:1px solid #EEE;
+
+font-size:15px;
+
+}
+
+.activity-table tr:hover{
+
+background:#F8FBFF;
+
+transition:.3s;
+
+}
+
+/*======================================================
+                    STATUS
+======================================================*/
+
+.status{
+
+padding:8px 16px;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:600;
+
+display:inline-block;
+
+}
+
+.status.taken{
+
+background:#DFF8EA;
+
+color:#18B69B;
+
+}
+
+.status.pending{
+
+background:#FFF4D8;
+
+color:#F4B400;
+
+}
+
+.status.missed{
+
+background:#FFE2E2;
+
+color:#E53935;
+
+}
+
+/*======================================================
+                    SUMMARY
+======================================================*/
+
+.report-summary{
+
+margin-bottom:35px;
+
+}
+
+.summary-card{
+
+background:linear-gradient(135deg,#2F6BFF,#18B69B);
+
+color:#fff;
+
+padding:35px;
+
+border-radius:22px;
+
+text-align:center;
+
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+
+}
+
+.summary-card i{
+
+font-size:48px;
+
+margin-bottom:20px;
+
+}
+
+.summary-card h3{
+
+font-size:24px;
+
+margin-bottom:10px;
+
+}
+
+.summary-card h2{
+
+font-size:48px;
+
+margin:20px 0;
+
+}
+
+.summary-card p{
+
+font-size:16px;
+
+opacity:.95;
+
+line-height:1.8;
+
+}
+
+/*======================================================
+                    RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.report-stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.charts-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.report-stats{
+
+grid-template-columns:1fr;
+
+}
+
+.page-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.summary-card h2{
+
+font-size:36px;
+
+}
+
+.activity-table{
+
+font-size:14px;
+
+}
+
+}

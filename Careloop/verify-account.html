@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify Account | CareLoop</title>
+
+    <link rel="stylesheet" href="verify-account.css">
+    
+    <link rel="stylesheet" href="verify-account.js">
+
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="verify-container">
+
+    <div class="verify-card">
+
+        <img src="images/logo.png" class="logo" alt="CareLoop">
+
+        <h1>Verify Your Account</h1>
+
+        <p class="subtitle">
+
+            We've sent a 6-digit verification code to
+
+        </p>
+
+        <span class="email">
+
+            ah***@gmail.com
+
+        </span>
+
+        <!-- OTP -->
+
+        <div class="otp-box">
+
+            <input type="text" maxlength="1" class="otp">
+
+            <input type="text" maxlength="1" class="otp">
+
+            <input type="text" maxlength="1" class="otp">
+
+            <input type="text" maxlength="1" class="otp">
+
+            <input type="text" maxlength="1" class="otp">
+
+            <input type="text" maxlength="1" class="otp">
+
+        </div>
+
+        <button id="verifyBtn">
+
+            Verify Account
+
+        </button>
+
+        <p class="timer">
+
+            Didn't receive the code?
+
+        </p>
+
+        <button id="resendBtn">
+
+            Resend Code (<span id="countdown">60</span>s)
+
+        </button>
+
+        <a href="login.html" class="back-login">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Login
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="verify-account.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>

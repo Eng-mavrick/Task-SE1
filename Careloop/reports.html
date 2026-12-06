@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | CareLoop</title>
+
+<link rel="shortcut icon" href="logo up.png">
+
+<link rel="stylesheet" href="reports.css">
+
+
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- ================= Sidebar ================= -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>
+
+<span class="blue1">Care</span><span class="green1">Loop</span>
+
+</h2>
+
+</div>
+
+<nav>
+
+<ul class="menu">
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-table-columns"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="medicines.html">
+
+<i class="fa-solid fa-pills"></i>
+
+<span>My Medicines</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reminders.html">
+
+<i class="fa-regular fa-bell"></i>
+
+<span>Reminders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="calendar.html">
+
+<i class="fa-regular fa-calendar"></i>
+
+<span>Calendar</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reports.html">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<span>Reports</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="family.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Family</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="prayer-times.html">
+
+<i class="fa-solid fa-mosque"></i>
+
+<span>Prayer Times</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>Settings</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</ul>
+
+</nav>
+
+</aside>
+
+
+<!-- ================= Main ================= -->
+
+<main class="main">
+
+<div class="palestine-banner">
+
+    <span>🇵🇸 فلسطين حرة</span>
+
+    <span class="divider">|</span>
+
+    <span>Free Palestine 🇵🇸</span>
+
+</div>
+
+<!--================ PAGE HEADER ================-->
+
+<section class="page-header">
+
+    <div>
+
+        <h1>
+
+            Reports
+
+        </h1>
+
+        <p>
+
+            View your medication statistics and health progress.
+
+        </p>
+
+    </div>
+
+    <button class="download-report">
+
+        <i class="fa-solid fa-download"></i>
+
+        Download Report
+
+    </button>
+
+</section>
+
+<!--================ STATISTICS ================-->
+
+<section class="report-stats">
+
+    <div class="report-card">
+
+        <div class="report-icon blue">
+
+            <i class="fa-solid fa-pills"></i>
+
+        </div>
+
+        <div>
+
+            <h2 id="totalMedicines">
+
+                --
+
+            </h2>
+
+            <p>Total Medicines</p>
+
+        </div>
+
+    </div>
+
+    <div class="report-card">
+
+        <div class="report-icon green">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+        </div>
+
+        <div>
+
+            <h2 id="takenMedicines">
+
+                --
+
+            </h2>
+
+            <p>Taken</p>
+
+        </div>
+
+    </div>
+
+    <div class="report-card">
+
+        <div class="report-icon orange">
+
+            <i class="fa-solid fa-clock"></i>
+
+        </div>
+
+        <div>
+
+            <h2 id="pendingMedicines">
+
+                --
+
+            </h2>
+
+            <p>Pending</p>
+
+        </div>
+
+    </div>
+
+    <div class="report-card">
+
+        <div class="report-icon red">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+        </div>
+
+        <div>
+
+            <h2 id="missedMedicines">
+
+                --
+
+            </h2>
+
+            <p>Missed</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="charts-grid">
+
+    <div class="chart-card">
+
+        <div class="card-header">
+
+            <h2>
+
+                Weekly Progress
+
+            </h2>
+
+        </div>
+
+        <canvas id="weeklyChart"></canvas>
+
+    </div>
+
+    <div class="chart-card">
+
+        <div class="card-header">
+
+            <h2>
+
+                Monthly Statistics
+
+            </h2>
+
+        </div>
+
+        <canvas id="monthlyChart"></canvas>
+
+    </div>
+
+</section>
+
+<section class="recent-report">
+
+    <div class="section-header">
+
+        <h2>
+
+            Recent Activity
+
+        </h2>
+
+    </div>
+
+    <div class="activity-table">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Date</th>
+
+                    <th>Medicine</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>08 Jun</td>
+
+                    <td>Panadol Extra</td>
+
+                    <td>
+
+                        <span class="status taken">
+
+                            Taken
+
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>09 Jun</td>
+
+                    <td>Vitamin D</td>
+
+                    <td>
+
+                        <span class="status pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>10 Jun</td>
+
+                    <td>Insulin</td>
+
+                    <td>
+
+                        <span class="status missed">
+
+                            Missed
+
+                        </span>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="report-summary">
+
+    <div class="summary-card">
+
+        <i class="fa-solid fa-heart-pulse"></i>
+
+        <h3>
+
+            Medication Adherence
+
+        </h3>
+
+        <h2 id="adherenceValue">
+
+            --%
+
+        </h2>
+
+        <p>
+
+            Keep taking your medicines on time to improve your health.
+
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+</div>
+
+<footer class="dashboard-footer">
+
+    <p>
+
+        © 2026 CareLoop Dashboard
+
+    </p>
+
+    <span>
+
+        Stay Healthy ❤️
+
+    </span>
+
+</footer>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

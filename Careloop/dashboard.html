@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | CareLoop</title>
+
+<link rel="shortcut icon" href="logo up.png">
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- ================= Sidebar ================= -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>
+
+<span class="blue">Care</span><span class="green">Loop</span>
+
+</h2>
+
+</div>
+
+<nav>
+
+<ul class="menu">
+
+<li class="active">
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-table-columns"></i>
+
+<span>Dashboard</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="medicines.html">
+
+<i class="fa-solid fa-pills"></i>
+
+<span>My Medicines</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reminders.html">
+
+<i class="fa-regular fa-bell"></i>
+
+<span>Reminders</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="calendar.html">
+
+<i class="fa-regular fa-calendar"></i>
+
+<span>Calendar</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="reports.html">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<span>Reports</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="family.html">
+
+<i class="fa-solid fa-users"></i>
+
+<span>Family</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="prayer-times.html">
+
+<i class="fa-solid fa-mosque"></i>
+
+<span>Prayer Times</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+<span>Settings</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+<span>Logout</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+
+<!-- ================= Main ================= -->
+
+<main class="main">
+
+<div class="palestine-banner">
+
+    <span>🇵🇸 فلسطين حرة</span>
+
+    <span class="divider">|</span>
+
+    <span>Free Palestine 🇵🇸</span>
+
+</div>
+
+
+<!-- Top -->
+
+<div class="topbar">
+
+
+<button id="toggleSidebar" class="menu-btn">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+<div>
+
+<h2>
+    <span id="greetingText"></span>
+
+    <span id="usernameprofile"></span>
+    👋
+</h2>
+
+<p>
+
+Stay healthy and never miss your medication.
+
+</p>
+
+</div>
+
+<div class="date-time">
+
+    <span id="currentDate">
+
+        Saturday, 11 Jul 2026
+
+    </span>
+
+    <span id="currentTime">
+
+        --:--
+
+    </span>
+
+</div>
+
+<div class="top-icons">
+
+<div class="notification" id="notificationBtn" >
+
+    <button class="notification-btn" id="notificationButton">
+
+        <i class="fa-regular fa-bell"></i>
+
+        <span class="notification-count" id="notificationCount">
+
+            0
+
+        </span>
+
+    </button>
+
+    <div class="notification-menu" id="notificationMenu">
+
+        <div class="notification-header">
+
+            <h3>
+
+                Notifications
+
+            </h3>
+
+        </div>
+
+        <div class="notification-list" id="notificationList">
+
+            <div class="notification-item">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <div>
+
+                    <h4>
+
+                        No Notifications
+
+                    </h4>
+
+                    <p>
+
+                        Your notifications will appear here.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="profile" id="profileBtn">
+
+    <img id="dashboardProfileImage"
+         src="images/default-avatar.png"
+         alt="Profile">
+
+    <div class="profile-info">
+
+        <h4 id="userNametop">
+            User Name
+        </h4>
+
+        <span id="userRole">
+            Patient
+        </span>
+
+    </div>
+
+    <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+</div>
+
+<div class="profile-dropdown" id="profileMenu">
+
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+        My Profile
+    </a>
+
+    <a href="settings.html">
+        <i class="fa-solid fa-gear"></i>
+        Settings
+    </a>
+
+    <a href="guide.html">
+        <i class="fa-solid fa-circle-question"></i>
+        Help Center
+    </a>
+
+    <hr>
+
+    <a href="login.html" class="logout-link">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+    </a>
+
+</div>
+</div>
+</div>
+
+
+<!-- Statistics -->
+
+<div class="stats">
+
+<div class="stat-card">
+
+    <div>
+
+        <h2 id="todayMedicines">
+
+            --
+
+        </h2>
+
+        <p>Medicines Today</p>
+
+    </div>
+
+    <i class="fa-solid fa-pills"></i>
+
+</div>
+
+<div class="stat-card">
+
+<div>
+
+<h2 id="upcomingReminder">
+
+    --
+
+</h2>
+
+<p>Upcoming Reminder</p>
+
+</div>
+
+<i class="fa-solid fa-bell"></i>
+
+</div>
+
+<div class="stat-card">
+
+<div>
+
+<h2 id="adherenceRate">
+
+    --%
+
+</h2>
+
+<p>Adherence</p>
+
+</div>
+
+<i class="fa-solid fa-chart-column"></i>
+
+</div>
+
+<div class="stat-card">
+
+<div>
+
+<h2 id="nextPrayer">
+
+    --
+
+</h2>
+
+<p>Next Prayer</p>
+
+</div>
+
+<i class="fa-solid fa-mosque"></i>
+
+</div>
+
+</div>
+
+<!-- Content -->
+
+<div class="content-grid">
+
+<!-- Medicines -->
+
+<section class="medicines">
+
+    <div class="section-header">
+
+        <h2>Today's Medicines</h2>
+
+        <a href="medicines.html">View All</a>
+
+    </div>
+
+    <div class="medicine-list">
+
+        <!-- Medicine Card -->
+
+        <div class="medicine-item">
+
+            <div class="medicine-info">
+
+                <div class="medicine-icon blue-bg">
+
+                    <i class="fa-solid fa-pills"></i>
+
+                </div>
+
+                <div>
+
+                    <h3 id="medicineName1">
+                        Medicine Name
+                    </h3>
+
+                    <span id="medicineTime1">
+                        --:--
+                    </span>
+
+                </div>
+
+            </div>
+
+            <span class="medicine-status" id="medicineStatus1">
+
+                Status
+
+            </span>
+
+        </div>
+
+        <!-- Medicine Card -->
+
+        <div class="medicine-item">
+
+            <div class="medicine-info">
+
+                <div class="medicine-icon green-bg">
+
+                    <i class="fa-solid fa-capsules"></i>
+
+                </div>
+
+                <div>
+
+                    <h3 id="medicineName2" >
+                        Medicine Name
+                    </h3>
+
+                    <span id="medicineTime2">
+                        --:--
+                    </span>
+
+                </div>
+
+            </div>
+
+            <span class="medicine-status" id="medicineStatus2">
+
+                Status
+
+            </span>
+
+        </div>
+
+        <!-- Medicine Card -->
+
+        <div class="medicine-item">
+
+            <div class="medicine-info">
+
+                <div class="medicine-icon orange-bg">
+
+                    <i class="fa-solid fa-tablets"></i>
+
+                </div>
+
+                <div>
+
+                    <h3 id="medicineName3">
+                        Medicine Name
+                    </h3>
+
+                    <span id="medicineTime3">
+                        --:--
+                    </span>
+
+                </div>
+
+            </div>
+
+            <span class="medicine-status" id="medicineStatus3">
+
+                Status
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Quick -->
+
+<section class="quick-actions">
+
+<h2>Quick Actions</h2>
+
+<div class="action-grid">
+
+<a href="medicines.html" class="action-card">
+
+<i class="fa-solid fa-plus"></i>
+
+<h3>Add Medicine</h3>
+
+</a>
+
+<a href="reminders.html" class="action-card">
+
+<i class="fa-solid fa-bell"></i>
+
+<h3>Add Reminder</h3>
+
+</a>
+
+<a href="family.html" class="action-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Family</h3>
+
+</a>
+
+<a href="family.html" class="action-card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>Emergency</h3>
+
+</a>
+
+</div>
+
+
+</section>
+
+<!-- Prayer -->
+
+<section id="prayer-times" class="prayer-card">
+
+    <div class="section-header">
+
+        <h2>
+
+            <i class="fa-solid fa-mosque"></i>
+
+            Prayer Times
+
+        </h2>
+
+        
+    </div>
+
+    <div class="next-prayer">
+
+        <h3>
+
+            Next Prayer
+
+        </h3>
+
+        <h1 id="nextPrayerName">
+
+            Fajr
+
+        </h1>
+
+        <span id="prayerCardTime">
+
+            04:15 AM
+
+        </span>
+
+    </div>
+
+    <div class="prayer-list">
+
+        <div class="prayer-item">
+
+            <span>
+
+                Fajr
+
+            </span>
+
+            <strong id="fajrTime">
+
+                --:--
+
+            </strong>
+
+        </div>
+
+        <div class="prayer-item">
+
+            <span>
+
+                Dhuhr
+
+            </span>
+
+            <strong id="dhuhrTime">
+
+                --:--
+
+            </strong>
+
+        </div>
+
+        <div class="prayer-item">
+
+            <span>
+
+                Asr
+
+            </span>
+
+            <strong id="asrTime">
+
+                --:--
+
+            </strong>
+
+        </div>
+
+        <div class="prayer-item">
+
+            <span>
+
+                Maghrib
+
+            </span>
+
+            <strong id="maghribTime">
+
+                --:--
+
+            </strong>
+
+        </div>
+
+        <div class="prayer-item">
+
+            <span>
+
+                Isha
+
+            </span>
+
+            <strong id="ishaTime">
+
+                --:--
+
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Progress -->
+
+<section class="progress">
+
+    <h2>Medication Adherence</h2>
+
+    <div class="progress-container">
+
+        <div class="circle">
+
+            <svg>
+
+                <circle class="bg"
+                        cx="80"
+                        cy="80"
+                        r="65"></circle>
+
+                <circle class="progress-circle"
+                        cx="80"
+                        cy="80"
+                        r="65"
+                        id="progressCircle"></circle>
+
+            </svg>
+
+            <div class="progress-number">
+
+                <h2 id="progressValue">
+
+                    --%
+
+                </h2>
+
+            </div>
+
+        </div>
+
+        <p>
+
+            Your medication adherence will appear here.
+
+        </p>
+
+    </div>
+
+</section>
+
+        <!-- Tip -->
+
+<section class="health-tip">
+
+<h2>
+
+Health Tip
+
+</h2>
+
+<div class="tip-card">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+<div>
+
+<h3 id="tipTitle">
+
+Daily Health Tip
+
+</h3>
+
+<p id="tipText">
+
+Loading today's tip...
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<div class="bottom-grid">
+
+<section class="today-summary">
+
+    <h2>Today's Summary</h2>
+
+    <div class="summary-list">
+
+        <div class="summary-item">
+
+            <i class="fa-solid fa-pills"></i>
+
+            <div>
+
+                <h4>Medicines Today</h4>
+
+                <span id="summaryMedicines">
+
+                    --
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="summary-item">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <div>
+
+                <h4>Next Reminder</h4>
+
+                <span id="summaryReminder">
+
+                    --
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="summary-item">
+
+            <i class="fa-solid fa-mosque"></i>
+
+            <div>
+
+                <h4>Next Prayer</h4>
+
+                <span id="summaryPrayer">
+
+                    --
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="summary-item">
+
+            <i class="fa-solid fa-heart-pulse"></i>
+
+            <div>
+
+                <h4>Health Status</h4>
+
+                <span id="summaryHealth">
+
+                    --
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="recent-activity">
+
+    <div class="section-header">
+
+        <h2>Recent Activity</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+
+            <div class="activity-icon medicine">
+
+                <i class="fa-solid fa-pills"></i>
+
+            </div>
+
+            <div class="activity-info">
+
+                <h4>Medicine Activity</h4>
+
+                <p id="activityMedicine">
+
+                    Your latest medicine activity will appear here.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <div class="activity-icon prayer">
+
+                <i class="fa-solid fa-mosque"></i>
+
+            </div>
+
+            <div class="activity-info">
+
+                <h4>Prayer Reminder</h4>
+
+                <p id="activityPrayer">
+
+                    Prayer reminders will appear here.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <div class="activity-icon notification">
+
+                <i class="fa-solid fa-bell"></i>
+
+            </div>
+
+            <div class="activity-info">
+
+                <h4>Notification</h4>
+
+                <p id="activityNotification">
+
+                    Latest notification will appear here.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="upcoming-events">
+
+    <div class="section-header">
+
+        <h2>Upcoming Events</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+    <div class="event-list">
+
+        <div class="event-item">
+
+            <div class="event-icon medicine">
+
+                <i class="fa-solid fa-pills"></i>
+
+            </div>
+
+            <div class="event-content">
+
+                <h4 id="nextMedicineName">
+
+                    Next Medicine
+
+                </h4>
+
+                <p id="nextMedicineTime">
+
+                    Waiting for your medicines...
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="event-item">
+
+            <div class="event-icon prayer">
+
+                <i class="fa-solid fa-mosque"></i>
+
+            </div>
+
+            <div class="event-content">
+
+                <h4 id="nextPrayerEvent">
+
+                    Next Prayer
+
+                </h4>
+
+                <p id="eventPrayerTime">
+
+                    Waiting for prayer time...
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="event-item">
+
+    <div class="event-icon tip">
+
+        <i class="fa-solid fa-heart-pulse"></i>
+
+    </div>
+
+    <div class="event-content">
+
+        <h4 id="dailyTip">
+
+            Daily Health Tip
+
+        </h4>
+
+        <p id="dailyTipText">
+
+            Your daily health tip will appear here.
+
+        </p>
+
+    </div>
+
+</div>
+
+        </div>
+
+</section>
+
+</div>
+
+</main>
+
+</div>
+
+<footer class="dashboard-footer">
+
+    <p>
+
+        © 2026 CareLoop Dashboard
+
+    </p>
+
+    <span>
+
+        Stay Healthy ❤️
+
+    </span>
+
+</footer>
+
+<script src="storage.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

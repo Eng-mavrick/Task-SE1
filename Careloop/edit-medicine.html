@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Edit Medicine | CareLoop</title>
+
+<link rel="shortcut icon" href="logo up.png">
+
+<link rel="stylesheet" href="add-medicines.css">
+
+<link rel="stylesheet" href="medicines.css">
+
+
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!--================ HEADER ================-->
+
+<header class="page-header">
+
+    <div class="logo">
+
+        <h2>
+
+            <span class="blue">Care</span><span class="green">Loop</span>
+
+        </h2>
+
+    </div>
+
+    <div class="palestine-banner">
+
+        🇵🇸 فلسطين حرة | Free Palestine 🇵🇸
+
+    </div>
+
+</header>
+
+<!--================ PAGE TITLE ================-->
+
+<section class="title-section">
+
+<h1 >
+    Edit Medicine
+</h1>
+
+<p>
+    Update your medicine information and schedule.
+</p>
+
+</section>
+
+<!--================ FORM ================-->
+
+<form id="medicineForm">
+
+<!--================ BASIC INFORMATION ================-->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-pills"></i>
+
+Basic Information
+
+</h2>
+
+<div class="grid">
+
+<div class="input-box">
+
+<label>
+
+Medicine Name *
+
+</label>
+
+<input
+type="text"
+id="medicineName"
+placeholder="Panadol Extra"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Category
+
+</label>
+
+<input
+type="text"
+id="medicineCategory"
+placeholder="Pain Relief">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Medicine Type
+
+</label>
+
+<select id="medicineType">
+
+<option>Tablet</option>
+
+<option>Capsule</option>
+
+<option>Syrup</option>
+
+<option>Injection</option>
+
+<option>Drops</option>
+
+<option>Inhaler</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Dosage
+
+</label>
+
+<input
+type="text"
+id="medicineDosage"
+placeholder="500 mg">
+
+</div>
+
+</div>
+
+</div>
+
+
+<!--================ SCHEDULE ================-->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-regular fa-clock"></i>
+
+Medicine Schedule
+
+</h2>
+
+<div class="grid">
+
+<div class="input-box">
+
+<label>
+
+Frequency
+
+</label>
+
+<select id="medicineFrequency">
+
+<option>Once Daily</option>
+
+<option>Twice Daily</option>
+
+<option>3 Times Daily</option>
+
+<option>Every 6 Hours</option>
+
+<option>Every 8 Hours</option>
+
+<option>Every 12 Hours</option>
+
+<option>Custom</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Medicine Time
+
+</label>
+
+<input
+type="time"
+id="medicineTime"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Start Date
+
+</label>
+
+<input
+type="date"
+id="medicineStartDate">
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+End Date
+
+</label>
+
+<input
+type="date"
+id="medicineEndDate">
+
+</div>
+
+</div>
+
+</div>
+
+<!--================ MEAL INFORMATION ================-->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-utensils"></i>
+
+Meal Information
+
+</h2>
+
+<div class="grid">
+
+<div class="input-box">
+
+<label>
+
+Take Medicine
+
+</label>
+
+<select id="medicineMeal">
+
+<option>Before Meal</option>
+
+<option>After Meal</option>
+
+<option>With Meal</option>
+
+<option>Any Time</option>
+
+</select>
+
+</div>
+
+
+
+</div>
+
+</div>
+
+<!--================ NOTES ================-->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-note-sticky"></i>
+
+Notes
+
+</h2>
+
+<div class="input-box full-width">
+
+<textarea
+
+id="medicineNotes"
+
+placeholder="Write any notes about this medicine...">
+
+</textarea>
+
+</div>
+
+</div>
+
+<!--================ ACTION BUTTONS ================-->
+
+<div class="form-buttons">
+
+<button
+type="button"
+class="cancel-btn"
+onclick="window.location.href='medicines.html'">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Cancel
+
+</button>
+
+<button
+type="submit"
+class="save-btn">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Update Medicine
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="storage.js"></script>
+
+<script src="edit-medicine.js"></script>
+
+</body>
+
+</html>

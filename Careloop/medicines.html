@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Medicines | CareLoop</title>
+
+    <link rel="shortcut icon" href="logo up.png">
+    <link rel="stylesheet" href="medicines.css">
+    <link rel="stylesheet" href="add-medicines.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- ================= Sidebar ================= -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2><span class="blue">Care</span><span class="green">Loop</span></h2>
+            </div>
+
+            <nav>
+                <ul class="menu">
+                    <li>
+                        <a href="dashboard.html">
+                            <i class="fa-solid fa-table-columns"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+
+                    <li class="active">
+                        <a href="medicines.html">
+                            <i class="fa-solid fa-pills"></i>
+                            <span>My Medicines</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="reminders.html">
+                            <i class="fa-regular fa-bell"></i>
+                            <span>Reminders</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="calendar.html">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Calendar</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="reports.html">
+                            <i class="fa-solid fa-chart-column"></i>
+                            <span>Reports</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="family.html">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Family</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="prayer-times.html">
+                            <i class="fa-solid fa-mosque"></i>
+                            <span>Prayer Times</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="profile.html">
+                            <i class="fa-regular fa-user"></i>
+                            <span>Profile</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="settings.html">
+                            <i class="fa-solid fa-gear"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="login.html">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- ================= Main ================= -->
+        <main class="main">
+            <div class="palestine-banner">
+                <span>🇵🇸 فلسطين حرة</span>
+                <span class="divider">|</span>
+                <span>Free Palestine 🇵🇸</span>
+            </div>
+
+            <section class="page-header">
+                <div>
+                    <h1>My Medicines</h1>
+                    <p>Manage your medications, schedules, and treatment progress.</p>
+                </div>
+
+                <button
+                    class="add-medicine-btn"
+                    id="addMedicineBtn"
+                    type="button"
+                    onclick="window.location.href='add-medicines.html'">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Medicine
+                </button>
+            </section>
+
+            <section class="medicine-stats">
+                <div class="medicine-stat-card">
+                    <div class="stat-icon total"><i class="fa-solid fa-pills"></i></div>
+                    <div><h2 id="totalMedicines">--</h2><p>Total Medicines</p></div>
+                </div>
+
+                <div class="medicine-stat-card">
+                    <div class="stat-icon taken"><i class="fa-solid fa-circle-check"></i></div>
+                    <div><h2 id="takenMedicines">--</h2><p>Taken Today</p></div>
+                </div>
+
+                <div class="medicine-stat-card">
+                    <div class="stat-icon pending"><i class="fa-solid fa-clock"></i></div>
+                    <div><h2 id="pendingMedicines">--</h2><p>Pending</p></div>
+                </div>
+
+                <div class="medicine-stat-card">
+                    <div class="stat-icon missed"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div><h2 id="missedMedicines">--</h2><p>Missed</p></div>
+                </div>
+            </section>
+
+            <section class="medicine-tools">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input
+                        id="searchMedicine"
+                        type="text"
+                        placeholder="Search medicine...">
+                </div>
+
+                <select id="statusFilter">
+                    <option value="All Status">All Status</option>
+                    <option value="Taken">Taken</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Missed">Missed</option>
+                    <option value="Paused">Paused</option>
+                </select>
+
+                <select id="sortMedicines">
+                    <option value="Sort By">Sort By</option>
+                    <option value="Name">Name</option>
+                    <option value="Time">Time</option>
+                    <option value="Status">Status</option>
+                </select>
+            </section>
+
+            <section class="medicines-container" id="medicinesContainer"></section>
+        </main>
+    </div>
+
+    <footer class="dashboard-footer">
+        <p>© 2026 CareLoop Dashboard</p>
+        <span>Stay Healthy ❤️</span>
+    </footer>
+
+    <script src="storage.js"></script>
+    <script src="medicines.js"></script>
+</body>
+</html>
